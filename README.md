@@ -2,6 +2,8 @@
 
 面向中国大陆家庭的高品质 AI 私人教师产品。首发以初中数学为主，通过持续了解孩子、个性化教学、动态学习计划、学习档案和家长报告，提供可持续的个性化学习支持。
 
+> **开发智能体请先读 [交接摘要](development/AGENT_HANDOFF.md)**。包含最新讨论、实现边界、本机验证记录与下一次提交的验收清单。本分支仅提供文档。
+
 ## 当前产品决策
 
 - 产品形态：响应式 Web，支持 PC 与手机浏览器；首版不开发原生 App 或微信小程序。
@@ -21,7 +23,7 @@
 - [套餐、额度与账户规则](docs/PRODUCT_RULES.md)
 - [技术架构](docs/TECHNICAL_ARCHITECTURE.md)
 - [合规与隐私要求](docs/COMPLIANCE_AND_PRIVACY.md)
-- [Harness 一体化开发任务书](development/HARNESS_IMPLEMENTATION_TASK.md)
+- [历史参考 · Harness 一体化开发任务书（已停用）](development/HARNESS_IMPLEMENTATION_TASK.md)
 
 ## 项目原则
 

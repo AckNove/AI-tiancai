@@ -1,0 +1,12 @@
+.env
+.venv/
+.pg*/
+*.log
+__pycache__/
+.pytest_cache/
+node_modules/
+.next/
+*.tsbuildinfo
+.pgpass
+web/public/ocr/
+/.deepseek.dpapi
